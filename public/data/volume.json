@@ -14,7 +14,7 @@
       "2031": 4527,
       "2032": 4902,
       "2033": 5252,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 867,
         "2022": 925,
         "2023": 1011,
@@ -29,7 +29,7 @@
         "2032": 1978,
         "2033": 2098
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 719,
         "2022": 759,
         "2023": 819,
@@ -44,7 +44,7 @@
         "2032": 1559,
         "2033": 1672
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 412,
         "2022": 451,
         "2023": 487,
@@ -59,7 +59,7 @@
         "2032": 1020,
         "2033": 1118
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 181,
         "2022": 190,
         "2023": 202,
@@ -77,7 +77,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 1921,
       "2022": 2070,
       "2023": 2207,
@@ -91,7 +91,7 @@
       "2031": 3935,
       "2032": 4267,
       "2033": 4671,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 686,
         "2022": 741,
         "2023": 791,
@@ -106,7 +106,7 @@
         "2032": 1525,
         "2033": 1664
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 655,
         "2022": 700,
         "2023": 745,
@@ -121,7 +121,7 @@
         "2032": 1376,
         "2033": 1497
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 450,
         "2022": 490,
         "2023": 524,
@@ -136,7 +136,7 @@
         "2032": 1119,
         "2033": 1247
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 130,
         "2022": 139,
         "2023": 147,
@@ -168,7 +168,7 @@
       "2031": 4603,
       "2032": 5004,
       "2033": 5441,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 667,
         "2022": 725,
         "2023": 783,
@@ -183,7 +183,7 @@
         "2032": 1675,
         "2033": 1814
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 518,
         "2022": 548,
         "2023": 591,
@@ -198,7 +198,7 @@
         "2032": 1081,
         "2033": 1166
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 492,
         "2022": 543,
         "2023": 585,
@@ -213,7 +213,7 @@
         "2032": 1259,
         "2033": 1370
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 394,
         "2022": 430,
         "2023": 473,
@@ -232,19 +232,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 2143,
-      "2022": 2269,
-      "2023": 2453,
-      "2024": 2660,
-      "2025": 2878,
-      "2026": 3121,
-      "2027": 3362,
-      "2028": 3609,
-      "2029": 3890,
-      "2030": 4215,
-      "2031": 4501,
-      "2032": 4832,
-      "2033": 5173,
+      "2021": 1908,
+      "2022": 2016,
+      "2023": 2183,
+      "2024": 2370,
+      "2025": 2570,
+      "2026": 2789,
+      "2027": 3010,
+      "2028": 3240,
+      "2029": 3499,
+      "2030": 3795,
+      "2031": 4056,
+      "2032": 4355,
+      "2033": 4667,
       "Gold Mining Companies": {
         "2021": 888,
         "2022": 939,
@@ -275,7 +275,7 @@
         "2032": 1382,
         "2033": 1467
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 343,
         "2022": 366,
         "2023": 403,
@@ -289,21 +289,6 @@
         "2031": 813,
         "2032": 897,
         "2033": 962
-      },
-      "Mining Service Contractors": {
-        "2021": 235,
-        "2022": 253,
-        "2023": 270,
-        "2024": 290,
-        "2025": 308,
-        "2026": 332,
-        "2027": 352,
-        "2028": 369,
-        "2029": 391,
-        "2030": 420,
-        "2031": 445,
-        "2032": 477,
-        "2033": 506
       },
       "_aggregated": true,
       "_level": 1
@@ -324,7 +309,7 @@
       "2031": 3306,
       "2032": 3545,
       "2033": 3841,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 615,
         "2022": 666,
         "2023": 721,
@@ -339,7 +324,7 @@
         "2032": 1434,
         "2033": 1551
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 562,
         "2022": 603,
         "2023": 636,
@@ -354,7 +339,7 @@
         "2032": 1149,
         "2033": 1242
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 271,
         "2022": 303,
         "2023": 323,
@@ -369,7 +354,7 @@
         "2032": 686,
         "2033": 755
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 151,
         "2022": 161,
         "2023": 169,
@@ -387,7 +372,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 1462,
       "2022": 1572,
       "2023": 1683,
@@ -401,7 +386,7 @@
       "2031": 3025,
       "2032": 3235,
       "2033": 3493,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 613,
         "2022": 660,
         "2023": 713,
@@ -416,7 +401,7 @@
         "2032": 1333,
         "2033": 1442
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 423,
         "2022": 459,
         "2023": 485,
@@ -431,7 +416,7 @@
         "2032": 913,
         "2033": 979
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 319,
         "2022": 340,
         "2023": 365,
@@ -446,7 +431,7 @@
         "2032": 788,
         "2033": 857
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 107,
         "2022": 113,
         "2023": 120,
@@ -478,7 +463,7 @@
       "2031": 3368,
       "2032": 3613,
       "2033": 3914,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 589,
         "2022": 634,
         "2023": 677,
@@ -493,7 +478,7 @@
         "2032": 1353,
         "2033": 1436
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 382,
         "2022": 405,
         "2023": 432,
@@ -508,7 +493,7 @@
         "2032": 832,
         "2033": 894
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 354,
         "2022": 395,
         "2023": 426,
@@ -523,7 +508,7 @@
         "2032": 882,
         "2033": 983
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 233,
         "2022": 254,
         "2023": 275,
@@ -542,19 +527,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 1500,
-      "2022": 1615,
-      "2023": 1725,
-      "2024": 1855,
-      "2025": 2018,
-      "2026": 2143,
-      "2027": 2325,
-      "2028": 2500,
-      "2029": 2687,
-      "2030": 2865,
-      "2031": 3057,
-      "2032": 3266,
-      "2033": 3500,
+      "2021": 1287,
+      "2022": 1386,
+      "2023": 1482,
+      "2024": 1596,
+      "2025": 1745,
+      "2026": 1857,
+      "2027": 2027,
+      "2028": 2184,
+      "2029": 2346,
+      "2030": 2504,
+      "2031": 2678,
+      "2032": 2858,
+      "2033": 3062,
       "Gold Mining Companies": {
         "2021": 583,
         "2022": 620,
@@ -585,7 +570,7 @@
         "2032": 924,
         "2033": 972
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 274,
         "2022": 302,
         "2023": 325,
@@ -599,21 +584,6 @@
         "2031": 647,
         "2032": 693,
         "2033": 738
-      },
-      "Mining Service Contractors": {
-        "2021": 213,
-        "2022": 229,
-        "2023": 243,
-        "2024": 259,
-        "2025": 273,
-        "2026": 286,
-        "2027": 298,
-        "2028": 316,
-        "2029": 341,
-        "2030": 361,
-        "2031": 379,
-        "2032": 408,
-        "2033": 438
       },
       "_aggregated": true,
       "_level": 1
@@ -634,7 +604,7 @@
       "2031": 1671,
       "2032": 1796,
       "2033": 1932,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 289,
         "2022": 316,
         "2023": 339,
@@ -649,7 +619,7 @@
         "2032": 711,
         "2033": 766
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 246,
         "2022": 268,
         "2023": 283,
@@ -664,7 +634,7 @@
         "2032": 514,
         "2033": 550
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 159,
         "2022": 169,
         "2023": 182,
@@ -679,7 +649,7 @@
         "2032": 430,
         "2033": 468
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 75,
         "2022": 80,
         "2023": 83,
@@ -697,7 +667,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 742,
       "2022": 808,
       "2023": 873,
@@ -711,7 +681,7 @@
       "2031": 1543,
       "2032": 1674,
       "2033": 1837,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 320,
         "2022": 350,
         "2023": 379,
@@ -726,7 +696,7 @@
         "2032": 765,
         "2033": 842
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 224,
         "2022": 241,
         "2023": 256,
@@ -741,7 +711,7 @@
         "2032": 431,
         "2033": 464
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 152,
         "2022": 167,
         "2023": 185,
@@ -756,7 +726,7 @@
         "2032": 394,
         "2033": 440
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 46,
         "2022": 50,
         "2023": 53,
@@ -788,7 +758,7 @@
       "2031": 1443,
       "2032": 1582,
       "2033": 1699,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 264,
         "2022": 285,
         "2023": 302,
@@ -803,7 +773,7 @@
         "2032": 587,
         "2033": 634
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 153,
         "2022": 164,
         "2023": 177,
@@ -818,7 +788,7 @@
         "2032": 332,
         "2033": 357
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 161,
         "2022": 176,
         "2023": 188,
@@ -833,7 +803,7 @@
         "2032": 386,
         "2033": 413
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 127,
         "2022": 136,
         "2023": 145,
@@ -852,19 +822,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 722,
-      "2022": 789,
-      "2023": 854,
-      "2024": 924,
-      "2025": 994,
-      "2026": 1082,
-      "2027": 1152,
-      "2028": 1235,
-      "2029": 1346,
-      "2030": 1471,
-      "2031": 1603,
-      "2032": 1732,
-      "2033": 1869,
+      "2021": 637,
+      "2022": 699,
+      "2023": 757,
+      "2024": 822,
+      "2025": 888,
+      "2026": 969,
+      "2027": 1030,
+      "2028": 1103,
+      "2029": 1209,
+      "2030": 1328,
+      "2031": 1452,
+      "2032": 1572,
+      "2033": 1703,
       "Gold Mining Companies": {
         "2021": 266,
         "2022": 294,
@@ -895,7 +865,7 @@
         "2032": 497,
         "2033": 537
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 145,
         "2022": 160,
         "2023": 176,
@@ -909,21 +879,6 @@
         "2031": 374,
         "2032": 416,
         "2033": 459
-      },
-      "Mining Service Contractors": {
-        "2021": 85,
-        "2022": 90,
-        "2023": 97,
-        "2024": 102,
-        "2025": 106,
-        "2026": 113,
-        "2027": 122,
-        "2028": 132,
-        "2029": 137,
-        "2030": 143,
-        "2031": 151,
-        "2032": 160,
-        "2033": 166
       },
       "_aggregated": true,
       "_level": 1
@@ -944,7 +899,7 @@
       "2031": 1484,
       "2032": 1603,
       "2033": 1707,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 273,
         "2022": 293,
         "2023": 316,
@@ -959,7 +914,7 @@
         "2032": 678,
         "2033": 720
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 240,
         "2022": 259,
         "2023": 279,
@@ -974,7 +929,7 @@
         "2032": 507,
         "2033": 539
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 116,
         "2022": 128,
         "2023": 138,
@@ -989,7 +944,7 @@
         "2032": 318,
         "2033": 341
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 56,
         "2022": 59,
         "2023": 62,
@@ -1007,7 +962,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 631,
       "2022": 678,
       "2023": 726,
@@ -1021,7 +976,7 @@
       "2031": 1323,
       "2032": 1425,
       "2033": 1511,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 242,
         "2022": 261,
         "2023": 283,
@@ -1036,7 +991,7 @@
         "2032": 553,
         "2033": 585
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 183,
         "2022": 194,
         "2023": 205,
@@ -1051,7 +1006,7 @@
         "2032": 393,
         "2033": 418
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 159,
         "2022": 174,
         "2023": 186,
@@ -1066,7 +1021,7 @@
         "2032": 391,
         "2033": 416
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 47,
         "2022": 49,
         "2023": 52,
@@ -1098,7 +1053,7 @@
       "2031": 1264,
       "2032": 1367,
       "2033": 1464,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 203,
         "2022": 216,
         "2023": 236,
@@ -1113,7 +1068,7 @@
         "2032": 456,
         "2033": 495
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 158,
         "2022": 168,
         "2023": 178,
@@ -1128,7 +1083,7 @@
         "2032": 330,
         "2033": 348
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 134,
         "2022": 144,
         "2023": 161,
@@ -1143,7 +1098,7 @@
         "2032": 331,
         "2033": 355
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 110,
         "2022": 117,
         "2023": 129,
@@ -1162,19 +1117,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 628,
-      "2022": 674,
-      "2023": 729,
-      "2024": 791,
-      "2025": 848,
-      "2026": 907,
-      "2027": 982,
-      "2028": 1073,
-      "2029": 1152,
-      "2030": 1223,
-      "2031": 1327,
-      "2032": 1436,
-      "2033": 1565,
+      "2021": 563,
+      "2022": 606,
+      "2023": 658,
+      "2024": 715,
+      "2025": 769,
+      "2026": 824,
+      "2027": 893,
+      "2028": 978,
+      "2029": 1052,
+      "2030": 1118,
+      "2031": 1218,
+      "2032": 1320,
+      "2033": 1441,
       "Gold Mining Companies": {
         "2021": 267,
         "2022": 291,
@@ -1205,7 +1160,7 @@
         "2032": 382,
         "2033": 416
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 118,
         "2022": 126,
         "2023": 139,
@@ -1219,21 +1174,6 @@
         "2031": 287,
         "2032": 316,
         "2033": 349
-      },
-      "Mining Service Contractors": {
-        "2021": 65,
-        "2022": 68,
-        "2023": 71,
-        "2024": 76,
-        "2025": 79,
-        "2026": 83,
-        "2027": 89,
-        "2028": 95,
-        "2029": 100,
-        "2030": 105,
-        "2031": 109,
-        "2032": 116,
-        "2033": 124
       },
       "_aggregated": true,
       "_level": 1
@@ -1254,7 +1194,7 @@
       "2031": 2086,
       "2032": 2246,
       "2033": 2407,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 399,
         "2022": 421,
         "2023": 455,
@@ -1269,7 +1209,7 @@
         "2032": 972,
         "2033": 1028
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 311,
         "2022": 327,
         "2023": 345,
@@ -1284,7 +1224,7 @@
         "2032": 605,
         "2033": 656
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 203,
         "2022": 225,
         "2023": 240,
@@ -1299,7 +1239,7 @@
         "2032": 515,
         "2033": 562
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 88,
         "2022": 92,
         "2023": 98,
@@ -1317,7 +1257,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 847,
       "2022": 924,
       "2023": 987,
@@ -1331,7 +1271,7 @@
       "2031": 1848,
       "2032": 1977,
       "2033": 2122,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 347,
         "2022": 381,
         "2023": 408,
@@ -1346,7 +1286,7 @@
         "2032": 839,
         "2033": 915
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 242,
         "2022": 264,
         "2023": 280,
@@ -1361,7 +1301,7 @@
         "2032": 533,
         "2033": 562
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 196,
         "2022": 213,
         "2023": 228,
@@ -1376,7 +1316,7 @@
         "2032": 486,
         "2033": 520
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 62,
         "2022": 66,
         "2023": 71,
@@ -1408,7 +1348,7 @@
       "2031": 1884,
       "2032": 2020,
       "2033": 2176,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 275,
         "2022": 298,
         "2023": 326,
@@ -1423,7 +1363,7 @@
         "2032": 600,
         "2033": 651
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 234,
         "2022": 254,
         "2023": 271,
@@ -1438,7 +1378,7 @@
         "2032": 507,
         "2033": 532
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 217,
         "2022": 232,
         "2023": 249,
@@ -1453,7 +1393,7 @@
         "2032": 541,
         "2033": 585
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 172,
         "2022": 184,
         "2023": 200,
@@ -1472,19 +1412,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 931,
-      "2022": 1007,
-      "2023": 1084,
-      "2024": 1164,
-      "2025": 1265,
-      "2026": 1369,
-      "2027": 1485,
-      "2028": 1598,
-      "2029": 1733,
-      "2030": 1869,
-      "2031": 2018,
-      "2032": 2186,
-      "2033": 2346,
+      "2021": 812,
+      "2022": 880,
+      "2023": 949,
+      "2024": 1022,
+      "2025": 1113,
+      "2026": 1210,
+      "2027": 1315,
+      "2028": 1418,
+      "2029": 1545,
+      "2030": 1669,
+      "2031": 1806,
+      "2032": 1962,
+      "2033": 2106,
       "Gold Mining Companies": {
         "2021": 328,
         "2022": 360,
@@ -1515,7 +1455,7 @@
         "2032": 643,
         "2033": 685
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 181,
         "2022": 196,
         "2023": 211,
@@ -1529,21 +1469,6 @@
         "2031": 422,
         "2032": 461,
         "2033": 492
-      },
-      "Mining Service Contractors": {
-        "2021": 119,
-        "2022": 127,
-        "2023": 135,
-        "2024": 142,
-        "2025": 152,
-        "2026": 159,
-        "2027": 170,
-        "2028": 180,
-        "2029": 188,
-        "2030": 200,
-        "2031": 212,
-        "2032": 224,
-        "2033": 240
       },
       "_aggregated": true,
       "_level": 1
@@ -1564,7 +1489,7 @@
       "2031": 1722,
       "2032": 1873,
       "2033": 2016,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 296,
         "2022": 326,
         "2023": 358,
@@ -1579,7 +1504,7 @@
         "2032": 735,
         "2033": 789
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 266,
         "2022": 284,
         "2023": 307,
@@ -1594,7 +1519,7 @@
         "2032": 580,
         "2033": 631
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 162,
         "2022": 178,
         "2023": 196,
@@ -1609,7 +1534,7 @@
         "2032": 422,
         "2033": 453
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 74,
         "2022": 77,
         "2023": 82,
@@ -1627,7 +1552,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 858,
       "2022": 923,
       "2023": 994,
@@ -1641,7 +1566,7 @@
       "2031": 1794,
       "2032": 1945,
       "2033": 2097,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 338,
         "2022": 366,
         "2023": 396,
@@ -1656,7 +1581,7 @@
         "2032": 791,
         "2033": 855
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 258,
         "2022": 271,
         "2023": 294,
@@ -1671,7 +1596,7 @@
         "2032": 539,
         "2033": 579
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 201,
         "2022": 222,
         "2023": 236,
@@ -1686,7 +1611,7 @@
         "2032": 495,
         "2033": 536
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 61,
         "2022": 64,
         "2023": 68,
@@ -1718,7 +1643,7 @@
       "2031": 1556,
       "2032": 1681,
       "2033": 1825,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 271,
         "2022": 297,
         "2023": 317,
@@ -1733,7 +1658,7 @@
         "2032": 618,
         "2033": 673
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 168,
         "2022": 176,
         "2023": 192,
@@ -1748,7 +1673,7 @@
         "2032": 378,
         "2033": 411
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 150,
         "2022": 165,
         "2023": 178,
@@ -1763,7 +1688,7 @@
         "2032": 378,
         "2033": 405
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 127,
         "2022": 138,
         "2023": 148,
@@ -1782,19 +1707,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 810,
-      "2022": 867,
-      "2023": 940,
-      "2024": 1016,
-      "2025": 1080,
-      "2026": 1172,
-      "2027": 1268,
-      "2028": 1358,
-      "2029": 1477,
-      "2030": 1597,
-      "2031": 1720,
-      "2032": 1852,
-      "2033": 2003,
+      "2021": 701,
+      "2022": 753,
+      "2023": 818,
+      "2024": 885,
+      "2025": 942,
+      "2026": 1027,
+      "2027": 1112,
+      "2028": 1194,
+      "2029": 1302,
+      "2030": 1412,
+      "2031": 1521,
+      "2032": 1639,
+      "2033": 1774,
       "Gold Mining Companies": {
         "2021": 286,
         "2022": 305,
@@ -1825,7 +1750,7 @@
         "2032": 521,
         "2033": 565
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 167,
         "2022": 182,
         "2023": 203,
@@ -1839,21 +1764,6 @@
         "2031": 410,
         "2032": 444,
         "2033": 479
-      },
-      "Mining Service Contractors": {
-        "2021": 109,
-        "2022": 114,
-        "2023": 122,
-        "2024": 131,
-        "2025": 138,
-        "2026": 145,
-        "2027": 156,
-        "2028": 164,
-        "2029": 175,
-        "2030": 185,
-        "2031": 199,
-        "2032": 213,
-        "2033": 229
       },
       "_aggregated": true,
       "_level": 1
@@ -1874,7 +1784,7 @@
       "2031": 1149,
       "2032": 1247,
       "2033": 1352,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 218,
         "2022": 232,
         "2023": 256,
@@ -1889,7 +1799,7 @@
         "2032": 503,
         "2033": 540
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 172,
         "2022": 183,
         "2023": 196,
@@ -1904,7 +1814,7 @@
         "2032": 354,
         "2033": 387
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 117,
         "2022": 125,
         "2023": 134,
@@ -1919,7 +1829,7 @@
         "2032": 282,
         "2033": 312
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 57,
         "2022": 60,
         "2023": 64,
@@ -1937,7 +1847,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 565,
       "2022": 609,
       "2023": 662,
@@ -1951,7 +1861,7 @@
       "2031": 1218,
       "2032": 1315,
       "2033": 1414,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 195,
         "2022": 211,
         "2023": 230,
@@ -1966,7 +1876,7 @@
         "2032": 483,
         "2033": 519
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 184,
         "2022": 198,
         "2023": 212,
@@ -1981,7 +1891,7 @@
         "2032": 392,
         "2033": 423
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 138,
         "2022": 149,
         "2023": 165,
@@ -1996,7 +1906,7 @@
         "2032": 344,
         "2033": 371
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 48,
         "2022": 51,
         "2023": 55,
@@ -2028,7 +1938,7 @@
       "2031": 1171,
       "2032": 1260,
       "2033": 1363,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 196,
         "2022": 211,
         "2023": 228,
@@ -2043,7 +1953,7 @@
         "2032": 417,
         "2033": 454
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 158,
         "2022": 168,
         "2023": 177,
@@ -2058,7 +1968,7 @@
         "2032": 320,
         "2033": 350
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 114,
         "2022": 122,
         "2023": 133,
@@ -2073,7 +1983,7 @@
         "2032": 270,
         "2033": 291
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 111,
         "2022": 120,
         "2023": 129,
@@ -2092,19 +2002,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 534,
-      "2022": 573,
-      "2023": 617,
-      "2024": 659,
-      "2025": 707,
-      "2026": 765,
-      "2027": 822,
-      "2028": 880,
-      "2029": 948,
-      "2030": 1021,
-      "2031": 1082,
-      "2032": 1160,
-      "2033": 1254,
+      "2021": 461,
+      "2022": 497,
+      "2023": 535,
+      "2024": 572,
+      "2025": 615,
+      "2026": 667,
+      "2027": 716,
+      "2028": 769,
+      "2029": 829,
+      "2030": 895,
+      "2031": 948,
+      "2032": 1018,
+      "2033": 1102,
       "Gold Mining Companies": {
         "2021": 194,
         "2022": 208,
@@ -2135,7 +2045,7 @@
         "2032": 285,
         "2033": 309
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 123,
         "2022": 135,
         "2023": 145,
@@ -2149,21 +2059,6 @@
         "2031": 275,
         "2032": 304,
         "2033": 332
-      },
-      "Mining Service Contractors": {
-        "2021": 73,
-        "2022": 76,
-        "2023": 82,
-        "2024": 87,
-        "2025": 92,
-        "2026": 98,
-        "2027": 106,
-        "2028": 111,
-        "2029": 119,
-        "2030": 126,
-        "2031": 134,
-        "2032": 142,
-        "2033": 152
       },
       "_aggregated": true,
       "_level": 1
@@ -2184,7 +2079,7 @@
       "2031": 1833,
       "2032": 1960,
       "2033": 2120,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 375,
         "2022": 402,
         "2023": 431,
@@ -2199,7 +2094,7 @@
         "2032": 839,
         "2033": 924
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 271,
         "2022": 292,
         "2023": 313,
@@ -2214,7 +2109,7 @@
         "2032": 571,
         "2033": 603
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 171,
         "2022": 184,
         "2023": 200,
@@ -2229,7 +2124,7 @@
         "2032": 422,
         "2033": 455
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 72,
         "2022": 77,
         "2023": 81,
@@ -2247,7 +2142,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 771,
       "2022": 823,
       "2023": 892,
@@ -2261,7 +2156,7 @@
       "2031": 1616,
       "2032": 1754,
       "2033": 1893,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 293,
         "2022": 312,
         "2023": 338,
@@ -2276,7 +2171,7 @@
         "2032": 694,
         "2033": 756
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 205,
         "2022": 216,
         "2023": 231,
@@ -2291,7 +2186,7 @@
         "2032": 401,
         "2033": 427
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 221,
         "2022": 240,
         "2023": 264,
@@ -2306,7 +2201,7 @@
         "2032": 560,
         "2033": 604
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 52,
         "2022": 55,
         "2023": 59,
@@ -2338,7 +2233,7 @@
       "2031": 1717,
       "2032": 1847,
       "2033": 1983,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 255,
         "2022": 273,
         "2023": 302,
@@ -2353,7 +2248,7 @@
         "2032": 633,
         "2033": 669
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 193,
         "2022": 208,
         "2023": 221,
@@ -2368,7 +2263,7 @@
         "2032": 393,
         "2033": 415
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 182,
         "2022": 199,
         "2023": 221,
@@ -2383,7 +2278,7 @@
         "2032": 449,
         "2033": 490
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 159,
         "2022": 175,
         "2023": 186,
@@ -2402,19 +2297,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 786,
-      "2022": 846,
-      "2023": 907,
-      "2024": 965,
-      "2025": 1037,
-      "2026": 1116,
-      "2027": 1205,
-      "2028": 1306,
-      "2029": 1395,
-      "2030": 1501,
-      "2031": 1629,
-      "2032": 1747,
-      "2033": 1880,
+      "2021": 698,
+      "2022": 752,
+      "2023": 806,
+      "2024": 859,
+      "2025": 926,
+      "2026": 999,
+      "2027": 1081,
+      "2028": 1176,
+      "2029": 1257,
+      "2030": 1354,
+      "2031": 1471,
+      "2032": 1581,
+      "2033": 1707,
       "Gold Mining Companies": {
         "2021": 283,
         "2022": 302,
@@ -2445,7 +2340,7 @@
         "2032": 460,
         "2033": 498
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 181,
         "2022": 194,
         "2023": 216,
@@ -2459,21 +2354,6 @@
         "2031": 427,
         "2032": 470,
         "2033": 504
-      },
-      "Mining Service Contractors": {
-        "2021": 88,
-        "2022": 94,
-        "2023": 101,
-        "2024": 106,
-        "2025": 111,
-        "2026": 117,
-        "2027": 124,
-        "2028": 130,
-        "2029": 138,
-        "2030": 147,
-        "2031": 158,
-        "2032": 166,
-        "2033": 173
       },
       "_aggregated": true,
       "_level": 1
@@ -2494,7 +2374,7 @@
       "2031": 1024,
       "2032": 1108,
       "2033": 1198,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 205,
         "2022": 217,
         "2023": 239,
@@ -2509,7 +2389,7 @@
         "2032": 432,
         "2033": 462
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 154,
         "2022": 168,
         "2023": 177,
@@ -2524,7 +2404,7 @@
         "2032": 335,
         "2033": 363
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 94,
         "2022": 101,
         "2023": 112,
@@ -2539,7 +2419,7 @@
         "2032": 255,
         "2033": 284
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 47,
         "2022": 49,
         "2023": 52,
@@ -2557,7 +2437,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 455,
       "2022": 493,
       "2023": 528,
@@ -2571,7 +2451,7 @@
       "2031": 982,
       "2032": 1055,
       "2033": 1140,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 194,
         "2022": 210,
         "2023": 227,
@@ -2586,7 +2466,7 @@
         "2032": 468,
         "2033": 512
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 133,
         "2022": 143,
         "2023": 151,
@@ -2601,7 +2481,7 @@
         "2032": 285,
         "2033": 305
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 98,
         "2022": 109,
         "2023": 116,
@@ -2616,7 +2496,7 @@
         "2032": 247,
         "2033": 263
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 30,
         "2022": 31,
         "2023": 34,
@@ -2648,7 +2528,7 @@
       "2031": 924,
       "2032": 997,
       "2033": 1084,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 137,
         "2022": 147,
         "2023": 159,
@@ -2663,7 +2543,7 @@
         "2032": 294,
         "2033": 317
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 110,
         "2022": 117,
         "2023": 126,
@@ -2678,7 +2558,7 @@
         "2032": 232,
         "2033": 251
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 112,
         "2022": 120,
         "2023": 128,
@@ -2693,7 +2573,7 @@
         "2032": 286,
         "2033": 319
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 77,
         "2022": 84,
         "2023": 91,
@@ -2712,19 +2592,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 455,
-      "2022": 487,
-      "2023": 519,
-      "2024": 552,
-      "2025": 594,
-      "2026": 640,
-      "2027": 691,
-      "2028": 748,
-      "2029": 807,
-      "2030": 863,
-      "2031": 939,
-      "2032": 1019,
-      "2033": 1091,
+      "2021": 405,
+      "2022": 434,
+      "2023": 462,
+      "2024": 492,
+      "2025": 530,
+      "2026": 573,
+      "2027": 621,
+      "2028": 672,
+      "2029": 727,
+      "2030": 779,
+      "2031": 850,
+      "2032": 924,
+      "2033": 990,
       "Gold Mining Companies": {
         "2021": 180,
         "2022": 194,
@@ -2755,7 +2635,7 @@
         "2032": 275,
         "2033": 295
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 91,
         "2022": 97,
         "2023": 105,
@@ -2769,21 +2649,6 @@
         "2031": 210,
         "2032": 232,
         "2033": 254
-      },
-      "Mining Service Contractors": {
-        "2021": 50,
-        "2022": 53,
-        "2023": 57,
-        "2024": 60,
-        "2025": 64,
-        "2026": 67,
-        "2027": 70,
-        "2028": 76,
-        "2029": 80,
-        "2030": 84,
-        "2031": 89,
-        "2032": 95,
-        "2033": 101
       },
       "_aggregated": true,
       "_level": 1
@@ -2804,7 +2669,7 @@
       "2031": 1178,
       "2032": 1256,
       "2033": 1361,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 212,
         "2022": 234,
         "2023": 255,
@@ -2819,7 +2684,7 @@
         "2032": 487,
         "2033": 528
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 190,
         "2022": 207,
         "2023": 226,
@@ -2834,7 +2699,7 @@
         "2032": 413,
         "2033": 440
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 110,
         "2022": 121,
         "2023": 133,
@@ -2849,7 +2714,7 @@
         "2032": 273,
         "2033": 304
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 44,
         "2022": 46,
         "2023": 49,
@@ -2867,7 +2732,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 532,
       "2022": 576,
       "2023": 622,
@@ -2881,7 +2746,7 @@
       "2031": 1129,
       "2032": 1208,
       "2033": 1307,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 216,
         "2022": 236,
         "2023": 257,
@@ -2896,7 +2761,7 @@
         "2032": 481,
         "2033": 525
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 164,
         "2022": 177,
         "2023": 189,
@@ -2911,7 +2776,7 @@
         "2032": 352,
         "2033": 370
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 115,
         "2022": 125,
         "2023": 135,
@@ -2926,7 +2791,7 @@
         "2032": 307,
         "2033": 339
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 37,
         "2022": 38,
         "2023": 41,
@@ -2958,7 +2823,7 @@
       "2031": 1067,
       "2032": 1148,
       "2033": 1237,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 183,
         "2022": 197,
         "2023": 210,
@@ -2973,7 +2838,7 @@
         "2032": 410,
         "2033": 441
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 120,
         "2022": 127,
         "2023": 139,
@@ -2988,7 +2853,7 @@
         "2032": 246,
         "2033": 265
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 123,
         "2022": 134,
         "2023": 143,
@@ -3003,7 +2868,7 @@
         "2032": 315,
         "2033": 341
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 76,
         "2022": 82,
         "2023": 89,
@@ -3022,19 +2887,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 488,
-      "2022": 523,
-      "2023": 570,
-      "2024": 617,
-      "2025": 657,
-      "2026": 703,
-      "2027": 751,
-      "2028": 803,
-      "2029": 856,
-      "2030": 932,
-      "2031": 997,
-      "2032": 1062,
-      "2033": 1139,
+      "2021": 427,
+      "2022": 459,
+      "2023": 502,
+      "2024": 544,
+      "2025": 581,
+      "2026": 623,
+      "2027": 666,
+      "2028": 712,
+      "2029": 758,
+      "2030": 828,
+      "2031": 886,
+      "2032": 946,
+      "2033": 1016,
       "Gold Mining Companies": {
         "2021": 173,
         "2022": 186,
@@ -3065,7 +2930,7 @@
         "2032": 297,
         "2033": 316
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 107,
         "2022": 117,
         "2023": 131,
@@ -3079,21 +2944,6 @@
         "2031": 241,
         "2032": 259,
         "2033": 283
-      },
-      "Mining Service Contractors": {
-        "2021": 61,
-        "2022": 64,
-        "2023": 68,
-        "2024": 73,
-        "2025": 76,
-        "2026": 80,
-        "2027": 85,
-        "2028": 91,
-        "2029": 98,
-        "2030": 104,
-        "2031": 111,
-        "2032": 116,
-        "2033": 123
       },
       "_aggregated": true,
       "_level": 1
@@ -3114,7 +2964,7 @@
       "2031": 4412,
       "2032": 4827,
       "2033": 5192,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 1122,
         "2022": 1231,
         "2023": 1356,
@@ -3129,7 +2979,7 @@
         "2032": 2647,
         "2033": 2861
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 540,
         "2022": 572,
         "2023": 619,
@@ -3144,7 +2994,7 @@
         "2032": 1137,
         "2033": 1200
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 251,
         "2022": 275,
         "2023": 304,
@@ -3159,7 +3009,7 @@
         "2032": 669,
         "2033": 736
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 192,
         "2022": 205,
         "2023": 218,
@@ -3177,7 +3027,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 1943,
       "2022": 2103,
       "2023": 2261,
@@ -3191,7 +3041,7 @@
       "2031": 4098,
       "2032": 4400,
       "2033": 4745,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 793,
         "2022": 845,
         "2023": 918,
@@ -3206,7 +3056,7 @@
         "2032": 1842,
         "2033": 2026
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 700,
         "2022": 763,
         "2023": 815,
@@ -3221,7 +3071,7 @@
         "2032": 1440,
         "2033": 1525
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 328,
         "2022": 366,
         "2023": 393,
@@ -3236,7 +3086,7 @@
         "2032": 889,
         "2033": 951
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 122,
         "2022": 129,
         "2023": 135,
@@ -3268,7 +3118,7 @@
       "2031": 2710,
       "2032": 2900,
       "2033": 3119,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 399,
         "2022": 439,
         "2023": 471,
@@ -3283,7 +3133,7 @@
         "2032": 992,
         "2033": 1074
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 350,
         "2022": 376,
         "2023": 402,
@@ -3298,7 +3148,7 @@
         "2032": 750,
         "2033": 795
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 248,
         "2022": 269,
         "2023": 297,
@@ -3313,7 +3163,7 @@
         "2032": 617,
         "2033": 661
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 226,
         "2022": 248,
         "2023": 269,
@@ -3332,19 +3182,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 1612,
-      "2022": 1718,
-      "2023": 1843,
-      "2024": 2018,
-      "2025": 2183,
-      "2026": 2346,
-      "2027": 2551,
-      "2028": 2743,
-      "2029": 2950,
-      "2030": 3171,
-      "2031": 3409,
-      "2032": 3669,
-      "2033": 3984,
+      "2021": 1441,
+      "2022": 1537,
+      "2023": 1648,
+      "2024": 1808,
+      "2025": 1963,
+      "2026": 2110,
+      "2027": 2299,
+      "2028": 2479,
+      "2029": 2670,
+      "2030": 2879,
+      "2031": 3102,
+      "2032": 3343,
+      "2033": 3642,
       "Gold Mining Companies": {
         "2021": 492,
         "2022": 525,
@@ -3375,7 +3225,7 @@
         "2032": 1161,
         "2033": 1247
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 407,
         "2022": 441,
         "2023": 477,
@@ -3389,21 +3239,6 @@
         "2031": 953,
         "2032": 1014,
         "2033": 1107
-      },
-      "Mining Service Contractors": {
-        "2021": 171,
-        "2022": 181,
-        "2023": 195,
-        "2024": 210,
-        "2025": 220,
-        "2026": 236,
-        "2027": 252,
-        "2028": 264,
-        "2029": 280,
-        "2030": 292,
-        "2031": 307,
-        "2032": 326,
-        "2033": 342
       },
       "_aggregated": true,
       "_level": 1
@@ -3424,7 +3259,7 @@
       "2031": 3923,
       "2032": 4193,
       "2033": 4448,
-      "Liquid MIBC – Bulk Supply": {
+      "Powder Sodium Meta Bisulphite": {
         "2021": 868,
         "2022": 935,
         "2023": 997,
@@ -3439,7 +3274,7 @@
         "2032": 1829,
         "2033": 1943
       },
-      "Liquid MIBC – Drummed / Packaged Supply": {
+      "Granular Sodium Meta Bisulphite": {
         "2021": 668,
         "2022": 723,
         "2023": 784,
@@ -3454,7 +3289,7 @@
         "2032": 1441,
         "2033": 1518
       },
-      "Blended Frother Formulations Containing MIBC": {
+      "Crystalline Sodium Meta Bisulphite": {
         "2021": 228,
         "2022": 245,
         "2023": 271,
@@ -3469,7 +3304,7 @@
         "2032": 612,
         "2033": 659
       },
-      "Other Commercial Supply Formats": {
+      "Solution / Liquid Sodium Meta Bisulphite": {
         "2021": 169,
         "2022": 181,
         "2023": 194,
@@ -3487,7 +3322,7 @@
       "_aggregated": true,
       "_level": 1
     },
-    "By Grade": {
+    "By Product Type": {
       "2021": 1790,
       "2022": 1928,
       "2023": 2051,
@@ -3501,7 +3336,7 @@
       "2031": 3676,
       "2032": 3992,
       "2033": 4267,
-      "Technical Grade": {
+      "Standard Sodium Meta Bisulphite": {
         "2021": 741,
         "2022": 809,
         "2023": 866,
@@ -3516,7 +3351,7 @@
         "2032": 1662,
         "2033": 1796
       },
-      "Industrial Grade": {
+      "High-Purity Sodium Meta Bisulphite": {
         "2021": 608,
         "2022": 654,
         "2023": 691,
@@ -3531,7 +3366,7 @@
         "2032": 1275,
         "2033": 1352
       },
-      "Flotation Reagent Grade": {
+      "Mining / Cyanide Destruction Grade": {
         "2021": 297,
         "2022": 315,
         "2023": 337,
@@ -3546,7 +3381,7 @@
         "2032": 774,
         "2033": 823
       },
-      "Other Commercial Grades": {
+      "Other Industrial Grades": {
         "2021": 144,
         "2022": 150,
         "2023": 157,
@@ -3578,7 +3413,7 @@
       "2031": 2320,
       "2032": 2502,
       "2033": 2675,
-      "Froth Formation in Flotation": {
+      "Depressant in Sulfide Gold Flotation": {
         "2021": 366,
         "2022": 391,
         "2023": 414,
@@ -3593,7 +3428,7 @@
         "2032": 809,
         "2033": 868
       },
-      "Froth Stability Control": {
+      "Cyanide Detoxification in Gold Processing": {
         "2021": 289,
         "2022": 312,
         "2023": 327,
@@ -3608,7 +3443,7 @@
         "2032": 634,
         "2033": 667
       },
-      "Sulphide Mineral Recovery Support": {
+      "pH Modifier and Oxygen Scavenger": {
         "2021": 266,
         "2022": 288,
         "2023": 311,
@@ -3623,7 +3458,7 @@
         "2032": 626,
         "2033": 677
       },
-      "Flotation Performance Optimization": {
+      "Depressant in Polymetallic Gold Ores": {
         "2021": 200,
         "2022": 212,
         "2023": 229,
@@ -3642,19 +3477,19 @@
       "_level": 1
     },
     "By End User": {
-      "2021": 1471,
-      "2022": 1600,
-      "2023": 1716,
-      "2024": 1839,
-      "2025": 1985,
-      "2026": 2149,
-      "2027": 2287,
-      "2028": 2483,
-      "2029": 2693,
-      "2030": 2914,
-      "2031": 3080,
-      "2032": 3307,
-      "2033": 3594,
+      "2021": 1309,
+      "2022": 1430,
+      "2023": 1534,
+      "2024": 1646,
+      "2025": 1781,
+      "2026": 1930,
+      "2027": 2054,
+      "2028": 2239,
+      "2029": 2430,
+      "2030": 2632,
+      "2031": 2785,
+      "2032": 2993,
+      "2033": 3260,
       "Gold Mining Companies": {
         "2021": 416,
         "2022": 453,
@@ -3685,7 +3520,7 @@
         "2032": 1193,
         "2033": 1297
       },
-      "Reagent Suppliers / Distributors": {
+      "Contract Treatment / Environmental Service Providers": {
         "2021": 315,
         "2022": 350,
         "2023": 387,
@@ -3699,21 +3534,6 @@
         "2031": 766,
         "2032": 817,
         "2033": 898
-      },
-      "Mining Service Contractors": {
-        "2021": 162,
-        "2022": 170,
-        "2023": 182,
-        "2024": 193,
-        "2025": 204,
-        "2026": 219,
-        "2027": 233,
-        "2028": 244,
-        "2029": 263,
-        "2030": 282,
-        "2031": 295,
-        "2032": 314,
-        "2033": 334
       },
       "_aggregated": true,
       "_level": 1

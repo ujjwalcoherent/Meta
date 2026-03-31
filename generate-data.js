@@ -50,41 +50,40 @@ function generateLeaf(baseValue, growthRate, isVolume) {
 }
 
 function buildSegments(scale, isVolume) {
-  // By Form (Product Form)
+  // By Form
   const byForm = {
-    "Liquid MIBC – Bulk Supply": generateLeaf((isVolume ? 900 : 10.0) * scale, 0.08, isVolume),
-    "Liquid MIBC – Drummed / Packaged Supply": generateLeaf((isVolume ? 700 : 7.5) * scale, 0.07, isVolume),
-    "Blended Frother Formulations Containing MIBC": generateLeaf((isVolume ? 400 : 4.5) * scale, 0.09, isVolume),
-    "Other Commercial Supply Formats": generateLeaf((isVolume ? 200 : 2.2) * scale, 0.06, isVolume)
+    "Powder Sodium Meta Bisulphite": generateLeaf((isVolume ? 900 : 10.0) * scale, 0.08, isVolume),
+    "Granular Sodium Meta Bisulphite": generateLeaf((isVolume ? 700 : 7.5) * scale, 0.07, isVolume),
+    "Crystalline Sodium Meta Bisulphite": generateLeaf((isVolume ? 400 : 4.5) * scale, 0.09, isVolume),
+    "Solution / Liquid Sodium Meta Bisulphite": generateLeaf((isVolume ? 200 : 2.2) * scale, 0.06, isVolume)
   };
 
   // By Grade
   const byGrade = {
-    "Technical Grade": generateLeaf((isVolume ? 800 : 8.5) * scale, 0.08, isVolume),
-    "Industrial Grade": generateLeaf((isVolume ? 600 : 6.5) * scale, 0.07, isVolume),
-    "Flotation Reagent Grade": generateLeaf((isVolume ? 500 : 5.5) * scale, 0.09, isVolume),
-    "Other Commercial Grades": generateLeaf((isVolume ? 150 : 1.8) * scale, 0.06, isVolume)
+    "Standard Sodium Meta Bisulphite": generateLeaf((isVolume ? 800 : 8.5) * scale, 0.08, isVolume),
+    "High-Purity Sodium Meta Bisulphite": generateLeaf((isVolume ? 600 : 6.5) * scale, 0.07, isVolume),
+    "Mining / Cyanide Destruction Grade": generateLeaf((isVolume ? 500 : 5.5) * scale, 0.09, isVolume),
+    "Other Industrial Grades": generateLeaf((isVolume ? 150 : 1.8) * scale, 0.06, isVolume)
   };
 
   // By Application in Gold Mining
   const byApplication = {
-    "Froth Formation in Flotation": generateLeaf((isVolume ? 700 : 7.5) * scale, 0.08, isVolume),
-    "Froth Stability Control": generateLeaf((isVolume ? 500 : 5.5) * scale, 0.07, isVolume),
-    "Sulphide Mineral Recovery Support": generateLeaf((isVolume ? 450 : 5.0) * scale, 0.09, isVolume),
-    "Flotation Performance Optimization": generateLeaf((isVolume ? 350 : 4.0) * scale, 0.08, isVolume)
+    "Depressant in Sulfide Gold Flotation": generateLeaf((isVolume ? 700 : 7.5) * scale, 0.08, isVolume),
+    "Cyanide Detoxification in Gold Processing": generateLeaf((isVolume ? 500 : 5.5) * scale, 0.07, isVolume),
+    "pH Modifier and Oxygen Scavenger": generateLeaf((isVolume ? 450 : 5.0) * scale, 0.09, isVolume),
+    "Depressant in Polymetallic Gold Ores": generateLeaf((isVolume ? 350 : 4.0) * scale, 0.08, isVolume)
   };
 
   // By End User
   const byEndUser = {
     "Gold Mining Companies": generateLeaf((isVolume ? 800 : 9.0) * scale, 0.08, isVolume),
     "Mineral Processing Plants": generateLeaf((isVolume ? 600 : 6.5) * scale, 0.07, isVolume),
-    "Reagent Suppliers / Distributors": generateLeaf((isVolume ? 400 : 4.5) * scale, 0.09, isVolume),
-    "Mining Service Contractors": generateLeaf((isVolume ? 250 : 2.8) * scale, 0.06, isVolume)
+    "Contract Treatment / Environmental Service Providers": generateLeaf((isVolume ? 400 : 4.5) * scale, 0.09, isVolume)
   };
 
   return {
     "By Form": byForm,
-    "By Grade": byGrade,
+    "By Product Type": byGrade,
     "By Application in Gold Mining": byApplication,
     "By End User": byEndUser
   };
@@ -100,41 +99,40 @@ function buildSpecialSegments(geo, scale, isVolume) {
   const miningScale = isNonAfrican ? 0.7 : 1.0;
   const industrialScale = isNonAfrican ? 1.3 : 1.0;
 
-  // By Form (Product Form)
+  // By Form
   const byForm = {
-    "Liquid MIBC – Bulk Supply": generateLeaf((isVolume ? 900 : 10.0) * scale * industrialScale, 0.08, isVolume),
-    "Liquid MIBC – Drummed / Packaged Supply": generateLeaf((isVolume ? 700 : 7.5) * scale, 0.07, isVolume),
-    "Blended Frother Formulations Containing MIBC": generateLeaf((isVolume ? 400 : 4.5) * scale * miningScale, 0.09, isVolume),
-    "Other Commercial Supply Formats": generateLeaf((isVolume ? 200 : 2.2) * scale, 0.06, isVolume)
+    "Powder Sodium Meta Bisulphite": generateLeaf((isVolume ? 900 : 10.0) * scale * industrialScale, 0.08, isVolume),
+    "Granular Sodium Meta Bisulphite": generateLeaf((isVolume ? 700 : 7.5) * scale, 0.07, isVolume),
+    "Crystalline Sodium Meta Bisulphite": generateLeaf((isVolume ? 400 : 4.5) * scale * miningScale, 0.09, isVolume),
+    "Solution / Liquid Sodium Meta Bisulphite": generateLeaf((isVolume ? 200 : 2.2) * scale, 0.06, isVolume)
   };
 
   // By Grade
   const byGrade = {
-    "Technical Grade": generateLeaf((isVolume ? 800 : 8.5) * scale, 0.08, isVolume),
-    "Industrial Grade": generateLeaf((isVolume ? 600 : 6.5) * scale * industrialScale, 0.07, isVolume),
-    "Flotation Reagent Grade": generateLeaf((isVolume ? 500 : 5.5) * scale * miningScale, 0.09, isVolume),
-    "Other Commercial Grades": generateLeaf((isVolume ? 150 : 1.8) * scale, 0.06, isVolume)
+    "Standard Sodium Meta Bisulphite": generateLeaf((isVolume ? 800 : 8.5) * scale, 0.08, isVolume),
+    "High-Purity Sodium Meta Bisulphite": generateLeaf((isVolume ? 600 : 6.5) * scale * industrialScale, 0.07, isVolume),
+    "Mining / Cyanide Destruction Grade": generateLeaf((isVolume ? 500 : 5.5) * scale * miningScale, 0.09, isVolume),
+    "Other Industrial Grades": generateLeaf((isVolume ? 150 : 1.8) * scale, 0.06, isVolume)
   };
 
   // By Application in Gold Mining
   const byApplication = {
-    "Froth Formation in Flotation": generateLeaf((isVolume ? 700 : 7.5) * scale * miningScale, 0.08, isVolume),
-    "Froth Stability Control": generateLeaf((isVolume ? 500 : 5.5) * scale * miningScale, 0.07, isVolume),
-    "Sulphide Mineral Recovery Support": generateLeaf((isVolume ? 450 : 5.0) * scale * miningScale, 0.09, isVolume),
-    "Flotation Performance Optimization": generateLeaf((isVolume ? 350 : 4.0) * scale * miningScale, 0.08, isVolume)
+    "Depressant in Sulfide Gold Flotation": generateLeaf((isVolume ? 700 : 7.5) * scale * miningScale, 0.08, isVolume),
+    "Cyanide Detoxification in Gold Processing": generateLeaf((isVolume ? 500 : 5.5) * scale * miningScale, 0.07, isVolume),
+    "pH Modifier and Oxygen Scavenger": generateLeaf((isVolume ? 450 : 5.0) * scale * miningScale, 0.09, isVolume),
+    "Depressant in Polymetallic Gold Ores": generateLeaf((isVolume ? 350 : 4.0) * scale * miningScale, 0.08, isVolume)
   };
 
   // By End User
   const byEndUser = {
     "Gold Mining Companies": generateLeaf((isVolume ? 800 : 9.0) * scale * miningScale, 0.08, isVolume),
     "Mineral Processing Plants": generateLeaf((isVolume ? 600 : 6.5) * scale, 0.07, isVolume),
-    "Reagent Suppliers / Distributors": generateLeaf((isVolume ? 400 : 4.5) * scale, 0.09, isVolume),
-    "Mining Service Contractors": generateLeaf((isVolume ? 250 : 2.8) * scale * miningScale, 0.06, isVolume)
+    "Contract Treatment / Environmental Service Providers": generateLeaf((isVolume ? 400 : 4.5) * scale, 0.09, isVolume)
   };
 
   return {
     "By Form": byForm,
-    "By Grade": byGrade,
+    "By Product Type": byGrade,
     "By Application in Gold Mining": byApplication,
     "By End User": byEndUser
   };
@@ -266,7 +264,7 @@ verify(valueData, 'value.json');
 verify(volumeData, 'volume.json');
 
 // Show sample
-console.log('\nSample - South Africa > By Form > Liquid MIBC – Bulk Supply (value):');
-console.log(JSON.stringify(valueData['South Africa']['By Form']['Liquid MIBC – Bulk Supply'], null, 2));
-console.log('\nSample - Guinea > By Application in Gold Mining > Froth Formation in Flotation (volume):');
-console.log(JSON.stringify(volumeData['Guinea']['By Application in Gold Mining']['Froth Formation in Flotation'], null, 2));
+console.log('\nSample - South Africa > By Form > Powder Sodium Meta Bisulphite (value):');
+console.log(JSON.stringify(valueData['South Africa']['By Form']['Powder Sodium Meta Bisulphite'], null, 2));
+console.log('\nSample - Guinea > By Application in Gold Mining > Depressant in Sulfide Gold Flotation (volume):');
+console.log(JSON.stringify(volumeData['Guinea']['By Application in Gold Mining']['Depressant in Sulfide Gold Flotation'], null, 2));

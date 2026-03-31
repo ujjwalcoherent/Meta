@@ -212,7 +212,7 @@ export default function DashboardPage() {
                 Coherent Dashboard
               </h1>
               <h2 className="text-sm text-black">
-                {dashboardName || 'Methyl Isobutyl Carbinol (MIBC) Market Assessment'}
+                {dashboardName || 'Sodium Meta Bisulphite Market Assessment'}
               </h2>
             </div>
           </div>
